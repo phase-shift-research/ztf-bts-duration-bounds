@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Code is licensed under MIT (LICENSE); text, tables, and aggregate JSON results are licensed under CC BY 4.0 (LICENSE-DATA.txt). Upstream ZTF BTS CSV data are not redistributed here."
+title: "Partial-Identification Bounds on Short-Duration Transient Fractions from Censored ZTF BTS Explorer Durations"
+authors:
+  - family-names: Sato
+    given-names: Kenji
+    affiliation: "phase-shift-research (independent)"
+version: 1.0.0
+date-released: 2026-12-31
+license:
+  - MIT
+  - CC-BY-4.0

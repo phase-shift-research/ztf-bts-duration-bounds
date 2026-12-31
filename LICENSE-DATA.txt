@@ -1,0 +1,7 @@
+Text, documentation, tables, and generated JSON result/certificate files in
+this repository (excluding source code files under code/, which are licensed
+under the MIT License in LICENSE) are licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+Copyright (c) 2026 Kenji Sato (phase-shift-research)
